@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Universal Language Translator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header Section -->
+        <header class="header">
+            <h1>Universal Language Translator</h1>
+            <p class="subtitle">Translate between 55+ world languages instantly with our comprehensive translation tool</p>
+        </header>
+
+        <!-- Main Translator Interface -->
+        <main class="translator-main">
+            <div class="translator-container">
+                <!-- Source Section -->
+                <div class="translator-section source-section">
+                    <div class="section-header">
+                        <label for="source-lang" class="form-label">From</label>
+                        <select id="source-lang" class="form-control language-select">
+                            <!-- Populated by JavaScript -->
+                        </select>
+                    </div>
+                    <div class="textarea-container">
+                        <textarea id="source-text" class="form-control source-textarea" placeholder="Enter text to translate..."></textarea>
+                        <div class="textarea-footer">
+                            <span id="char-counter" class="char-counter">0 characters</span>
+                            <button id="clear-btn" class="btn btn--outline btn--sm">Clear</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Swap Button -->
+                <div class="swap-section">
+                    <button id="swap-btn" class="btn btn--outline swap-btn" title="Swap languages">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M7 16l-4-4 4-4M17 8l4 4-4 4M3 12h18"/>
+                        </svg>
+                    </button>
+                </div>
+
+                <!-- Target Section -->
+                <div class="translator-section target-section">
+                    <div class="section-header">
+                        <label for="target-lang" class="form-label">To</label>
+                        <select id="target-lang" class="form-control language-select">
+                            <!-- Populated by JavaScript -->
+                        </select>
+                    </div>
+                    <div class="textarea-container">
+                        <textarea id="target-text" class="form-control target-textarea" placeholder="Translation will appear here..." readonly></textarea>
+                        <div class="textarea-footer">
+                            <span id="detected-lang" class="detected-lang"></span>
+                            <button id="copy-btn" class="btn btn--outline btn--sm" disabled>Copy</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Translate Button -->
+            <div class="translate-section">
+                <button id="translate-btn" class="btn btn--primary btn--lg translate-button">
+                    Translate
+                </button>
+            </div>
+        </main>
+
+        <!-- Sample Phrases Section -->
+        <section class="sample-phrases">
+            <h3>Quick Translations</h3>
+            <div class="phrases-grid" id="phrases-grid">
+                <!-- Populated by JavaScript -->
+            </div>
+        </section>
+
+        <!-- Statistics Section -->
+        <section class="statistics">
+            <h3>Translation Statistics</h3>
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-number" id="total-languages">55+</div>
+                    <div class="stat-label">Supported Languages</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">100B+</div>
+                    <div class="stat-label">Daily Translations Worldwide</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">EN ↔ ES</div>
+                    <div class="stat-label">Most Popular Language Pair</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about">
+            <h3>About This Translator</h3>
+            <div class="about-content">
+                <div class="about-card">
+                    <h4>🌍 Global Coverage</h4>
+                    <p>Support for 55+ world languages including major languages like English, Chinese, Spanish, Hindi, Arabic, and many more regional languages.</p>
+                </div>
+                <div class="about-card">
+                    <h4>🔄 Smart Features</h4>
+                    <p>Auto-detection of source language, language swapping, text copying, and character counting for a seamless translation experience.</p>
+                </div>
+                <div class="about-card">
+                    <h4>📱 Demo Mode</h4>
+                    <p>This is a demonstration interface. In a production environment, this would integrate with translation APIs like Google Translate, Microsoft Translator, or Amazon Translate.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Translation APIs</h4>
+                    <ul>
+                        <li>Google Cloud Translation API</li>
+                        <li>Microsoft Translator Text API</li>
+                        <li>Amazon Translate</li>
+                        <li>DeepL API</li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Demo Limitations</h4>
+                    <p>This is a client-side demonstration. Real implementation would require server-side API integration for actual translations.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Features</h4>
+                    <ul>
+                        <li>55+ Language Support</li>
+                        <li>Auto Language Detection</li>
+                        <li>Bidirectional Translation</li>
+                        <li>Copy & Share Results</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Universal Language Translator - Demo Version</p>
+            </div>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
